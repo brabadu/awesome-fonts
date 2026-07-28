@@ -16,6 +16,7 @@ A curated list of fonts and typography resources.
 ## General
 * [27 fonts (give or take) that explain your world](https://www.vox.com/2015/2/8/7475667/27-fonts-give-or-take-that-explain-your-world)
 * [Fontjoy](http://fontjoy.com/) - Generate font combinations with deep learning
+* [Google Fonts Pairings](https://alltoolsverse.com/tools/google-fonts-pairings/) - Curated heading and body font combinations with live previews and ready-to-copy CSS.
 * [Fonts In Use](https://fontsinuse.com/) - A public archive of typography
 * [font-contrast](https://github.com/ayaanahad/font-contrast) - Measured x-height, cap height and real advance width for 54 open-source families, read from the font binaries. CC0 dataset.
 * [Typewolf](https://www.typewolf.com/)
