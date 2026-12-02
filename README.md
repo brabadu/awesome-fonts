@@ -170,6 +170,7 @@ A curated list of fonts and typography resources.
 * [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
 * [Lilex](https://github.com/mishamyrt/Lilex) - Modern programming font containing a set of ligatures for common programming multi-character combinations
 * [Monoid](https://github.com/larsenwork/monoid)
+* [OpenMono](https://openmono.com/) - Free, open source mono font built on Iosevka: 90 styles in 9 weights and 5 widths, with 55 code ligatures
 * [PragmataPro](https://www.fsd.it/shop/fonts/pragmatapro/) - Proprietary font with special ligatures for Haskell, Agda, APL, etc
 * [Victor Mono](https://rubjo.github.io/victor-mono/) - A free programming font with semi-connected cursive italics, symbol ligatures and Latin, Cyrillic and Greek characters
 
