@@ -163,6 +163,7 @@ A curated list of fonts and typography resources.
 #### Programming fonts with ligatures
 * [Cascadia Code](https://github.com/microsoft/cascadia-code) - Monospaced font by Microsoft designed to enhance the modern look and feel of the Windows Terminal
 * [FiraCode](https://github.com/tonsky/FiraCode) - Monospaced font with programming ligatures
+* [FiraD2](https://github.com/partrita/FiraD2) - Free monospace programming font that keeps FiraCode's ligatures and adds Hangul glyphs from D2Coding, with Nerd Font and web-font builds.
 * [Fixedsys Excelsior](https://github.com/kika/fixedsys)
 * [Hasklig](https://github.com/i-tu/Hasklig)
 * [Iosevka](https://github.com/be5invis/Iosevka) - Spatially efficient monospace font family for programming. Built from code.
