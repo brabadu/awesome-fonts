@@ -21,6 +21,7 @@ A curated list of fonts and typography resources.
 * [font-contrast](https://github.com/ayaanahad/font-contrast) - Measured x-height, cap height and real advance width for 54 open-source families, read from the font binaries. CC0 dataset.
 * [Typewolf](https://www.typewolf.com/)
 * [WhatFontIs-Bench](https://github.com/whatfontis/WhatFontIs-Bench) - Open benchmark dataset for font identification: 11,995 images of words set in 600 known fonts on real surfaces and scenes
+* [Font Picker](https://font-picker.com) - Browse, preview and compare hundreds of Google Fonts in real-time. Find the perfect typeface with live preview — no signup needed.
 
 ## Free fonts
 
