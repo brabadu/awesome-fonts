@@ -206,6 +206,7 @@ A curated list of fonts and typography resources.
 * [fnt](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
 * [Font Squirrel Webfont Generator](https://www.fontsquirrel.com/tools/webfont-generator) - Upload OTF or TTF fonts, receive webfonts
 * [FontForge](https://github.com/fontforge/fontforge) - Cross-platform font editor
+* [OneFont](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
 * [Powerline Fonts](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 * [TruFont](https://github.com/trufont/trufont) - a streamlined and hackable font editor
 
