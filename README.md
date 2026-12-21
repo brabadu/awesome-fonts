@@ -65,6 +65,7 @@ A curated list of fonts and typography resources.
 * [Vazirmatn Soft](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 * [Vigil](https://github.com/vigilantkeno/vigilfont) - A softened geometric grotesk for body copy, rounded by hierarchy rather than uniformly
 * [WorkSans](https://github.com/weiweihuanghuang/Work-Sans)
+* [xkcd-font](https://github.com/ipython/xkcd-font) - Fonts derived from the handwriting of xkcd author Randall Munroe (CC BY-NC 3.0)
 
 
 ## Emojis
