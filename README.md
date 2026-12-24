@@ -210,6 +210,7 @@ A curated list of fonts and typography resources.
 * [FontForge](https://github.com/fontforge/fontforge) - Cross-platform font editor
 * [OneFont](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
 * [Powerline Fonts](https://github.com/powerline/fonts) - Patched fonts for Powerline users
+* [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
 * [TruFont](https://github.com/trufont/trufont) - a streamlined and hackable font editor
 
 ## License
