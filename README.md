@@ -15,6 +15,7 @@ A curated list of fonts and typography resources.
 
 ## General
 * [27 fonts (give or take) that explain your world](https://www.vox.com/2015/2/8/7475667/27-fonts-give-or-take-that-explain-your-world)
+* [AI default fonts](https://github.com/ChiZhangcn/ai-default-fonts) - Which fonts ChatGPT, Gemini and Claude put on a web page when none is named: 108 generations, with prompts and scripts. CC BY 4.0 dataset.
 * [Fontjoy](http://fontjoy.com/) - Generate font combinations with deep learning
 * [Google Fonts Pairings](https://alltoolsverse.com/tools/google-fonts-pairings/) - Curated heading and body font combinations with live previews and ready-to-copy CSS.
 * [Fonts In Use](https://fontsinuse.com/) - A public archive of typography
