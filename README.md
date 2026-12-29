@@ -61,6 +61,7 @@ A curated list of fonts and typography resources.
 * [Martian Mono](https://github.com/evilmartians/mono) - Free and open-source monospaced font from Evil Martians
 * [Monaspace](https://github.com/githubnext/monaspace) - An innovative superfamily of fonts for code
 * [Open Baskerville](https://github.com/klepas/open-baskerville)
+* [Pandion Petrarca](https://lukebradford.github.io/pandion-web/) - Francesco Griffo’s italic of 1503, restored as a free digital typeface
 * [Redacted](https://github.com/christiannaths/Redacted-Font) - Keep your wireframes free of distracting Lorem Ipsum
 * [SansBullshitSans](https://github.com/RoelN/SansBullshitSans)
 * [Sixrow](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
