@@ -212,6 +212,7 @@ A curated list of fonts and typography resources.
 * [FontForge](https://github.com/fontforge/fontforge) - Cross-platform font editor
 * [Moonotype](https://moonotype.jross.dev/) - Font that runs Lua programs and draws their output using glyph substitution rules
 * [OneFont](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
+* [OwnFonts](https://github.com/c4p0/OwnFonts) - Web app that turns a filled-in handwriting template into a font, with a spacing and kerning editor
 * [Powerline Fonts](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 * [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
 * [squigglist](https://github.com/monlex13/squigglist) - Command line tool that builds a font which underlines the words and phrases on your list
