@@ -59,6 +59,7 @@ A curated list of fonts and typography resources.
 * [Inter](https://github.com/rsms/inter) - A typeface specially designed for user interfaces
 * [Libre Franklin](https://github.com/impallari/Libre-Franklin) - An interpretation and expansion based on Morris Fuller Benton’s 1912 classic
 * [Martian Mono](https://github.com/evilmartians/mono) - Free and open-source monospaced font from Evil Martians
+* [Mekkdo](https://github.com/Mek-awy/mekkdo) - Arabic and Latin display variable font with weight, width and optical size axes, under the SIL OFL
 * [Monaspace](https://github.com/githubnext/monaspace) - An innovative superfamily of fonts for code
 * [Open Baskerville](https://github.com/klepas/open-baskerville)
 * [Redacted](https://github.com/christiannaths/Redacted-Font) - Keep your wireframes free of distracting Lorem Ipsum
