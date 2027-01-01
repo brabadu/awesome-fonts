@@ -209,6 +209,7 @@ A curated list of fonts and typography resources.
 ## Other
 * [Command line font-manager](https://github.com/alyssais/font)
 * [Ductus](https://ductus.sorenblank.com/) - Turn your own handwriting into a font right in the browser
+* [easyfontkit](https://github.com/MakersMCP/easyfontkit) - Command line tool that saves the fonts a website really uses, with each one's license and the closest free match
 * [fnt](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
 * [FontForge](https://github.com/fontforge/fontforge) - Cross-platform font editor
 * [Moonotype](https://moonotype.jross.dev/) - Font that runs Lua programs and draws their output using glyph substitution rules
