@@ -66,7 +66,6 @@ A curated list of fonts and typography resources.
 * [Redacted](https://github.com/christiannaths/Redacted-Font) - Keep your wireframes free of distracting Lorem Ipsum
 * [SansBullshitSans](https://github.com/RoelN/SansBullshitSans)
 * [Sixrow](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
-* [TempleOS](https://github.com/umikosystems/templeos-font) - Generate fonts using the same glyphs as TempleOS
 * [Urbanist](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
 * [Vazirmatn Soft](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 * [Vigil](https://github.com/vigilantkeno/vigilfont) - A softened geometric grotesk for body copy, rounded by hierarchy rather than uniformly
@@ -220,6 +219,7 @@ A curated list of fonts and typography resources.
 * [Powerline Fonts](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 * [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
 * [squigglist](https://github.com/monlex13/squigglist) - Command line tool that builds a font which underlines the words and phrases on your list
+* [TempleOS](https://github.com/umikosystems/templeos-font) - Generate fonts using the same glyphs as TempleOS
 * [TruFont](https://github.com/trufont/trufont) - a streamlined and hackable font editor
 
 ## License
