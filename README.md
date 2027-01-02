@@ -52,6 +52,7 @@ A curated list of fonts and typography resources.
 * [AtF Spark](https://github.com/aftertheflood/sparks) - Font designed to create sparklines
 * [Barlow](https://github.com/jpt/barlow) - A grotesk variable font superfamily
 * [C64 Keyboard](https://github.com/szabadkai/c64-keyboard-font) - Commodore 64 keycap lettering and PETSCII symbols, reconstructed from keyboard photos
+* [Community Sans](https://github.com/clementrog/community-sans) - Handwriting variable font averaged from the finger drawings of about 51,000 people, under the SIL OFL
 * [Datatype](https://franktisellano.github.io/datatype/) - Variable font that turns text expressions into inline bar charts, sparklines and pie charts
 * [Decoy Font](https://www.mixfont.com/experiments/decoy-font) - A TTF font that hides what you're typing from AI
 * [Geist](https://vercel.com/font) - Sans, Serif, Mono and Pixel font family from Vercel's Geist Design System
