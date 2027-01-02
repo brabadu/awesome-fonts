@@ -209,6 +209,7 @@ A curated list of fonts and typography resources.
 
 ## Other
 * [Command line font-manager](https://github.com/alyssais/font)
+* [CopyCursive](https://copycursive.com/) - Browser-based cursive font and printable handwriting worksheet generator with customizable guide lines, slant, and PDF export
 * [Ductus](https://ductus.sorenblank.com/) - Turn your own handwriting into a font right in the browser
 * [easyfontkit](https://github.com/MakersMCP/easyfontkit) - Command line tool that saves the fonts a website really uses, with each one's license and the closest free match
 * [fnt](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
